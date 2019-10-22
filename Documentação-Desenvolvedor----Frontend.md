@@ -1,5 +1,7 @@
 # Frontend
 
+O frontend da aplicação foi desenvolvido em Angular, para isso siga as instruções abaixo para startar a aplicação.
+
 Para começar a contribuir com o Projeto Hubble, basta seguir os seguintes passos:
 
 ## 1 - Instale o NodeJS e o npm
@@ -10,13 +12,7 @@ sudo apt-get install nodejs
 sudo apt-get install npm
 ```
 
-## 1 - Clone o repositório em seu computador
-
-```
-http://seu_nome.seu_sobrenome@www.tools.ages.pucrs.br/Hublle/Front-angular.git
-```
-
-## 2 - Entre na pasta gerada após o clone e instale o Angular e o pacote do Material Design
+## 2 - Instale o Angular e o pacote do Material Design
 
 ```
 cd nome_da_pasta
