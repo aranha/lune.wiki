@@ -36,6 +36,25 @@
 $ npm install
 ```
 
+## Banco de Dados
+
+Antes de começar a rodar o projeto você precisa ter o [mongodb](https://www.mongodb.com/) instalado, para isso siga o passo a passo.
+
+Primeiro atualize os pacotes:
+```
+sudo apt-get update
+```
+Após atualizar os pacotes instale o mongodb utilizando o seguinte comando:
+
+```
+sudo apt-get install -y mongodb-org
+```
+Após isso apenas inicialize o mongodb como um serviço, para isso use:
+
+```
+sudo service mongod start
+```
+
 ## Running the app
 
 ```bash
