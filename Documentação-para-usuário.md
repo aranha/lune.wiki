@@ -1,1 +1,3 @@
-.
+# Lune
+
+Este projeto consiste em uma plataforma que facilita a aquisição de créditos complementares de estudantes, a partir da busca personalizada por eventos acadêmicos de seu interesse, além de, centralizar todos os eventos acadêmicos em um único lugar, onde é fácil a busca a partir de critérios de interesse do estudante (valor de inscrição, data e local), que filtrem os resultados e que serve como meio de administrar seus créditos complementares.
